@@ -1,0 +1,4 @@
+langchain
+langchain-google-generativeai
+python-dotenv
+google-generativeai
